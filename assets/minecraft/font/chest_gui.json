@@ -1,0 +1,27 @@
+{
+    "providers":[
+        {
+            "type": "bitmap",
+            "file":"font/generic_54_blocked.png",
+            "height": 90,
+            "ascent": -22,
+            "chars": [
+                "1"
+            ]
+        },
+        {
+            "type": "space",
+            "advances": {
+                " ": 4,
+                "a": 17
+            }
+        },
+        {
+            "type": "space",
+            "advances": {
+                " ": 4,
+                "b": -125
+            }
+        }
+    ]
+}

@@ -1,0 +1,57 @@
+{
+	"parent": "item/handheld_rod",
+	"textures": {
+		"layer0": "item/carrot_on_a_stick"
+	},
+	"overrides": [
+		{ "predicate": { "custom_model_data": 1}, "model": "item/carrot_on_a_stick/0/navigator" },
+		{ "predicate": { "custom_model_data": 8}, "model": "item/carrot_on_a_stick/0/back" },
+        
+		{ "predicate": { "custom_model_data": 9}, "model": "item/carrot_on_a_stick/0/expand_left" },
+		{ "predicate": { "custom_model_data": 10}, "model": "item/carrot_on_a_stick/0/expand_right" },
+
+
+		{ "predicate": { "custom_model_data": 1000}, "model": "item/carrot_on_a_stick/100/warps" },	
+
+
+		{ "predicate": { "custom_model_data": 1002}, "model": "item/carrot_on_a_stick/100/manage_teams" },
+
+		{ "predicate": { "custom_model_data": 1003}, "model": "item/carrot_on_a_stick/100/join_teams" },
+        
+		{ "predicate": { "custom_model_data": 1004}, "model": "item/carrot_on_a_stick/100/start_game" },
+
+
+		{ "predicate": { "custom_model_data": 1005}, "model": "item/carrot_on_a_stick/100/settings" },
+
+		{ "predicate": { "custom_model_data": 1100}, "model": "item/carrot_on_a_stick/110/spawn" },
+
+
+		{ "predicate": { "custom_model_data": 2000}, "model": "item/carrot_on_a_stick/200/map" },
+
+		{ "predicate": { "custom_model_data": 2001}, "model": "item/carrot_on_a_stick/200/filled_map" },
+
+		{ "predicate": { "custom_model_data": 3103}, "model": "item/carrot_on_a_stick/310/randomize" },
+
+		{ "predicate": { "custom_model_data": 3105}, "model": "item/carrot_on_a_stick/310/view_teams" },
+
+		{ "predicate": { "custom_model_data": 5007}, "model": "item/carrot_on_a_stick/500/points_to_win" },
+
+
+		{ "predicate": { "custom_model_data": 10040}, "model": "item/carrot_on_a_stick/100_0/spectate_game" },
+
+		{ "predicate": { "custom_model_data": 30000}, "model": "item/carrot_on_a_stick/300/join_red_team" },
+		
+        { "predicate": { "custom_model_data": 30001}, "model": "item/carrot_on_a_stick/300/leave_team_red" },
+	
+        { "predicate": { "custom_model_data": 30040}, "model": "item/carrot_on_a_stick/300/join_blue_team" },
+		{ "predicate": { "custom_model_data": 30041}, "model": "item/carrot_on_a_stick/300/leave_team_blue" },
+		{ "predicate": { "custom_model_data": 51031}, "model": "item/carrot_on_a_stick/510/decrease" },
+		{ "predicate": { "custom_model_data": 51051}, "model": "item/carrot_on_a_stick/510/increase" },
+		{ "predicate": { "custom_model_data": 60063}, "model": "item/carrot_on_a_stick/600/death_particle_off" },
+		{ "predicate": { "custom_model_data": 60070}, "model": "item/carrot_on_a_stick/600/night_vision_off" },
+		{ "predicate": { "custom_model_data": 60071}, "model": "item/carrot_on_a_stick/600/night_vision" }
+
+
+
+	]
+}

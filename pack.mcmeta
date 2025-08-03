@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "pack_format": 46,
+    "description": "Double Chest carnage",
+    "authors": ["Pizztakio","rubl"],
+    "supported_formats":[15,180]
+  }
+}
